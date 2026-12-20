@@ -73,10 +73,13 @@ jobs:
           name: Video Render #${{ github.run_number }}
           files: output/final_clean.mp4
 
-      - name: Kirim Video ke Telegram
+      - name: Kirim Video & Caption ke Telegram
         run: |
+          CAPTION="✅ Video Render #${{ github.run_number }} siap upload!"
+          if [ -f "input/caption.txt" ]; then
+            CAPTION=$(cat input/caption.txt)
+          fi
           curl -F chat_id="${{ secrets.TELEGRAM_CHAT_ID }}" \
                -F video=@"output/final_clean.mp4" \
-               -F caption="✅ Video Render #${{ github.run_number }} siap upload!" \
+               -F caption="$CAPTION" \
                "https://api.telegram.org/bot${{ secrets.TELEGRAM_TOKEN }}/sendVideo"
-          

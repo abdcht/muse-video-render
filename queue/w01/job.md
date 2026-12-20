@@ -1,6 +1,6 @@
 # Job @1 Pertanian — Lampu Perangkap Hama Tenaga Surya
 
-Worker: w02
+Worker: w01
 Room: @1 Afiliator 1 - Pertanian
 Product: Lampu perangkap hama tenaga surya (generic, no brand claim)
 Format: 4 sequential vertical 9:16 clips, 5 seconds each, total 20 seconds

@@ -1,8 +1,8 @@
 {
   "w01": "READY",
-  "w02": "READY",
-  "w03": "READY",
-  "w04": "READY",
-  "w05": "READY",
-  "last_used": "w02"
+  "w02": "PAUSED",
+  "w03": "PAUSED",
+  "w04": "PAUSED",
+  "w05": "PAUSED",
+  "last_used": "w01"
 }

@@ -1,32 +1,43 @@
 1
-00:00:00,000 --> 00:00:03,300
-Alhamdulillah, paket andalan buat kebun
-akhirnya sampai juga.
+00:00:00,000 --> 00:00:02,637
+Alhamdulillah, paket andalan buat kebun akhirnya
 
 2
-00:00:03,300 --> 00:00:04,976
-Kemasannya rapi, segelnya aman.
+00:00:02,637 --> 00:00:03,296
+sampai juga.
 
 3
-00:00:04,976 --> 00:00:09,033
-Jujur, semenjak rutin pakai nutrisi ini,
-tanaman jadi kelihatan lebih segar
+00:00:03,296 --> 00:00:04,999
+Kemasannya rapi, segelnya aman.
 
 4
-00:00:09,033 --> 00:00:12,008
-dan daunnya makin sehat
-walau cuaca lagi nggak menentu.
+00:00:04,999 --> 00:00:07,196
+Jujur, semenjak rutin pakai nutrisi ini,
 
 5
-00:00:12,008 --> 00:00:14,118
-Perawatan kebun jadi jauh lebih tenang.
+00:00:07,196 --> 00:00:09,284
+tanaman jadi kelihatan lebih segar dan
 
 6
-00:00:14,118 --> 00:00:17,526
-Yang mau coba juga buat tanamannya,
-mumpung stoknya masih aman,
+00:00:09,284 --> 00:00:11,261
+daunnya makin sehat walau cuaca lagi
 
 7
-00:00:17,526 --> 00:00:19,689
-langsung cek aja
-di keranjang kuning ya.
+00:00:11,261 --> 00:00:12,030
+nggak menentu.
+
+8
+00:00:12,030 --> 00:00:14,173
+Perawatan kebun jadi jauh lebih tenang.
+
+9
+00:00:14,173 --> 00:00:16,095
+Yang mau coba juga buat tanamannya,
+
+10
+00:00:16,095 --> 00:00:18,293
+mumpung stoknya masih aman, langsung cek
+
+11
+00:00:18,293 --> 00:00:19,776
+aja di keranjang kuning ya.

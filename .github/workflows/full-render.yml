@@ -1,0 +1,76 @@
+name: Full Render and Clean Video
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'input/**'
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Gabung Klip, Audio & Cleaning
+        run: |
+          mkdir -p temp output
+
+          # 1. Normalisasi semua klip ke 1080x1920 30fps agar aman saat digabung
+          > temp/list.txt
+          for f in $(ls input/clips/*.mp4 2>/dev/null | sort); do
+            base=$(basename "$f")
+            ffmpeg -y -i "$f" \
+              -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setsar=1" \
+              -c:v libx264 -preset fast -crf 18 -an \
+              "temp/norm_${base}"
+            echo "file 'norm_${base}'" >> temp/list.txt
+          done
+
+          # 2. Gabungkan semua klip menjadi satu video mentah
+          ffmpeg -y -f concat -safe 0 -i temp/list.txt -c copy temp/merged_video.mp4
+
+          # 3. Siapkan Filter Video (Cleaning + Subtitle jika ada)
+          VF="crop=iw*0.96:ih*0.96,scale=1080:1920:flags=lanczos,eq=contrast=1.03:brightness=0.01:saturation=1.04,noise=alls=4:allf=t+u"
+          if [ -f "input/sub.srt" ]; then
+            VF="${VF},subtitles=input/sub.srt:force_style='Fontsize=16,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,Outline=2,Alignment=2,MarginV=50'"
+          fi
+
+          # 4. Gabung Audio (VO + BGM) + Render Final + Strip Metadata C2PA
+          if [ -f "input/vo.mp3" ] && [ -f "input/bgm.mp3" ]; then
+            ffmpeg -y -i temp/merged_video.mp4 -i input/vo.mp3 -stream_loop -1 -i input/bgm.mp3 \
+              -filter_complex "[1:a]atempo=1.02,highpass=f=80,lowpass=f=15000[vo];[2:a]volume=0.15[bgm];[vo][bgm]amix=inputs=2:duration=first:dropout_transition=2[aout]" \
+              -map 0:v -map "[aout]" \
+              -map_metadata -1 -map_chapters -1 \
+              -vf "$VF" \
+              -c:v libx264 -preset medium -crf 21 -pix_fmt yuv420p \
+              -c:a aac -b:a 192k -shortest -movflags +faststart \
+              output/final_clean.mp4
+          elif [ -f "input/vo.mp3" ]; then
+            ffmpeg -y -i temp/merged_video.mp4 -i input/vo.mp3 \
+              -map 0:v -map 1:a \
+              -map_metadata -1 -map_chapters -1 \
+              -vf "$VF" \
+              -af "atempo=1.02,highpass=f=80,lowpass=f=15000" \
+              -c:v libx264 -preset medium -crf 21 -pix_fmt yuv420p \
+              -c:a aac -b:a 192k -shortest -movflags +faststart \
+              output/final_clean.mp4
+          else
+            ffmpeg -y -i temp/merged_video.mp4 \
+              -map_metadata -1 -map_chapters -1 \
+              -vf "$VF" \
+              -c:v libx264 -preset medium -crf 21 -pix_fmt yuv420p \
+              -an -movflags +faststart \
+              output/final_clean.mp4
+          fi
+
+      - name: Upload Hasil Video Final
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-final-clean
+          path: output/final_clean.mp4
+          retention-days: 3

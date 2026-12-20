@@ -1,1 +1,8 @@
-{"w01": "READY", "w02": "READY", "w03": "READY", "w04": "READY", "w05": "READY", "last_used": "w05"}
+{
+  "w01": "READY",
+  "w02": "READY",
+  "w03": "READY",
+  "w04": "READY",
+  "w05": "READY",
+  "last_used": "w01"
+}

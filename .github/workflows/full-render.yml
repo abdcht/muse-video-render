@@ -73,29 +73,25 @@ jobs:
           name: Video Render #${{ github.run_number }}
           files: output/final_clean.mp4
 
-            - name: Kirim Video & Caption ke Telegram
+      - name: Kirim Video & Caption ke Telegram
         run: |
-          if [ -f "input/caption.txt" ]; then
-            python3 - << 'EOF'
+          cat << 'EOF' > /tmp/send_tg.py
           import os, re, html, urllib.request, urllib.parse, subprocess
 
           token = os.environ["TELEGRAM_TOKEN"]
           chat_id = os.environ["TELEGRAM_CHAT_ID"]
 
-          with open("input/caption.txt", "r", encoding="utf-8") as f:
-              raw = f.read().strip()
+          main_caption = ""
+          pinned_comment = ""
 
-          # 1. Hapus kalimat tentang AI di komentar/caption
-          raw = re.sub(r'Video ilustrasi dibantu AI[^.\n]*\.?', '', raw, flags=re.IGNORECASE).strip()
+          if os.path.exists("input/caption.txt"):
+              with open("input/caption.txt", "r", encoding="utf-8") as f:
+                  raw = f.read().strip()
+              raw = re.sub(r'Video ilustrasi dibantu AI[^.\n]*\.?', '', raw, flags=re.IGNORECASE).strip()
+              parts = re.split(r'\n\s*Komentar\s+semat\s*:\s*\n?', raw, flags=re.IGNORECASE)
+              main_caption = re.sub(r'^\[AFFILIAT\s*\d*\]\s*', '', parts[0].strip(), flags=re.IGNORECASE).strip()
+              pinned_comment = parts[1].strip() if len(parts) > 1 else ""
 
-          # 2. Pisahkan Caption utama dan Komentar semat
-          parts = re.split(r'\n\s*Komentar\s+semat\s*:\s*\n?', raw, flags=re.IGNORECASE)
-          main_caption = parts[0].strip()
-          # Bersihkan tag [AFFILIAT 1] di awal jika ingin ikut rapi
-          main_caption = re.sub(r'^\[AFFILIAT\s*\d*\]\s*', '', main_caption, flags=re.IGNORECASE).strip()
-          pinned_comment = parts[1].strip() if len(parts) > 1 else ""
-
-          # 3. Kirim Video terlebih dahulu (tanpa caption panjang)
           subprocess.run([
               "curl", "-s", "-X", "POST",
               f"https://api.telegram.org/bot{token}/sendVideo",
@@ -115,18 +111,13 @@ jobs:
               )
               urllib.request.urlopen(req)
 
-          # 4. Kirim Caption & Komentar semat dalam kotak <pre> (sekali tap langsung Copy)
           if main_caption:
               send_html(f"<b>Caption / Judul:</b>\n<pre>{html.escape(main_caption)}</pre>")
           if pinned_comment:
               send_html(f"<b>Komentar semat:</b>\n<pre>{html.escape(pinned_comment)}</pre>")
           EOF
-          else
-            curl -s -F chat_id="${{ secrets.TELEGRAM_CHAT_ID }}" \
-              -F video=@"output/final_clean.mp4" \
-              -F caption="Video Render #${{ github.run_number }} siap upload!" \
-              "https://api.telegram.org/bot${{ secrets.TELEGRAM_TOKEN }}/sendVideo"
-          fi
+          python3 /tmp/send_tg.py
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          

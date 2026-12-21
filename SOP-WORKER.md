@@ -2,6 +2,13 @@
 
 Berlaku untuk semua worker: w01, w02, w03, w04, w05, dan seterusnya.
 
+## Pembagian tugas dan limit
+
+- Muse tidak perlu mengecek status limit worker atau memindahkan `job.md` secara manual.
+- Setiap tugas baru ditulis seperti biasa ke `queue/w01/job.md`.
+- Bila ada banyak produk sekaligus, bagi rata ke `w01`, `w02`, dan `w03`.
+- Sistem STB otomatis mendeteksi limit dan mengalihkan eksekusi ke worker berikutnya yang aktif.
+
 ## Aturan folder render `input/`
 
 - DILARANG membuat subfolder produk di dalam `input/`, seperti `input/<nama_produk>/`.

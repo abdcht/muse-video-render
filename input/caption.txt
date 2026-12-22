@@ -1,5 +1,18 @@
 @1 Pertanian
-Caption: Ajir kosong jangan dibiarkan. Tanam benih kecipir 1000 biji, rambatannya penuh buah segar. Cek harga di keranjang oren ya.
-Komentar semat: Isi 1000 biji, cocok buat kebun rumah sampai skala besar. Klik keranjang oren buat cek harga dan stok hari ini ya.
-Link produk: https://shopee.co.id/product/1919542056/57469547657
-Catatan posting: tautkan produk dari link di atas, cek harga terbaru, aktifkan label AI bila tersedia. Video dramatisasi dibantu AI, hasil tanam bisa berbeda.
+
+Caption:
+```
+Daun cabai bolong-bolong dimakan hama? Semprot pestisida nabati organik, daun bersih lagi. Cek harga di keranjang oren ya.
+```
+
+Komentar tersemat:
+```
+Formula nabati 500 ml, dosis ikut label ya. Klik keranjang oren buat cek harga dan stok hari ini.
+```
+
+Link produk:
+```
+https://shopee.co.id/product/1022916211/50708857623
+```
+
+Catatan posting: tautkan produk dari link di atas, cek harga terbaru, aktifkan label AI bila tersedia. Video dramatisasi dibantu AI, hasil bisa berbeda.

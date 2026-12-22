@@ -1,23 +1,31 @@
 1
-00:00:00,300 --> 00:00:02,200
-Pohon rambutannya subur,
+00:00:00,250 --> 00:00:02,000
+Pak, ajirnya sudah siap...
 
 2
-00:00:02,200 --> 00:00:04,184
-tapi buahnya kok sedikit ya, Pak?
+00:00:02,000 --> 00:00:04,300
+tapi mau ditanami apa, ya?
 
 3
-00:00:05,200 --> 00:00:07,583
-Coba tak rawat pakai Rambutan Booster,
+00:00:05,150 --> 00:00:07,300
+Coba tanam kecipir ini aja, Bu.
 
 4
-00:00:08,100 --> 00:00:09,786
-dosisnya ikut label ya, Bu.
+00:00:07,300 --> 00:00:09,810
+Isinya seribu biji, jadi bisa tanam banyak.
 
 5
-00:00:10,200 --> 00:00:12,331
-Semoga musim ini buahnya lebih lebat.
+00:00:10,100 --> 00:00:11,400
+Alhamdulillah, Pak...
 
 6
-00:00:12,936 --> 00:00:14,672
-Cek harganya di keranjang ya.
+00:00:11,400 --> 00:00:13,210
+rambatannya penuh, buahnya banyak dan segar-segar ya.
+
+7
+00:00:13,250 --> 00:00:14,000
+Iya, Bu.
+
+8
+00:00:14,000 --> 00:00:14,920
+Cek harganya di keranjang, ya.

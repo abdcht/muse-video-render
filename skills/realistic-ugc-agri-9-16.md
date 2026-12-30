@@ -53,3 +53,13 @@ Kamu adalah kreator konten pertanian Indonesia dan cinematographer yang menulis 
 ### Clip 3 (00:10 - 00:15) — Hasil & Penutup Santai
 - **Prompt (EN):** [Medium shot vertical 9:16 in the same morning garden, farmer smiling warmly while holding the product near healthy green foliage, gentle breeze moving leaves naturally, soft morning sunlight, authentic handheld smartphone video feel, no text, no watermark.]
 - **Dialog (ID):** "[1 kalimat penutup santai, misal: Praktis buat perawatan rutin di kebun, layak dicoba.]"
+
+## Update 2026-12-31
+- Pemeran cukup laki-laki petani saja assets/karakter-suami.png. Jangan pasangan dua orang.
+- Penutup perempuan cantik berhijab wajah glowing badan berisi proporsional pinggang ramping sambil mempromosikan produk dan CTA keranjang oren.
+- Frame pertama lahan/tanaman penuh layar, orang kecil atau tanpa orang, teks hook besar 3-5 kata. Pola thumbnail pemenang.
+- Wajib ref.jpg foto persis listing, kemasan sinkron bentuk warna label.
+- Voiceover bahasa Indonesia saja, suara remaja laki-laki antusias natural gaya skill Qlfi, kalimat pendek jeda napas intonasi naik turun, volume keras jelas sekitar -14 LUFS, musik jauh di bawah suara, naskah promo saja.
+- Satu produk pemenang dibuat beberapa versi hook berbeda.
+- Output root input/: clips/*.mp4, vo.mp3, sub.srt, caption.txt, komentar.txt, link-produk.txt terpisah tanpa label.
+- Pekerja w01-w06.

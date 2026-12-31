@@ -1,23 +1,11 @@
 1
-00:00:00,400 --> 00:00:01,700
-Daunnya kuning,
+00:00:00,300 --> 00:00:02,240
+Pot baru jangan asal isi tanah.
 
 2
-00:00:01,700 --> 00:00:03,050
-tanamannya kerdil banget ini.
+00:00:03,400 --> 00:00:06,210
+Pakai Super Trubus, buat sayur buah dan hias.
 
 3
-00:00:05,300 --> 00:00:07,400
-Coba pakai Highscore asam amino ini.
-
-4
-00:00:07,400 --> 00:00:09,190
-Dosisnya ikut label, ya.
-
-5
-00:00:10,300 --> 00:00:12,700
-Alhamdulillah, daunnya hijau lebar, buahnya lebat.
-
-6
-00:00:12,700 --> 00:00:14,760
-CO keranjang oren, ya!
+00:00:08,400 --> 00:00:10,630
+Yang mau nanam, cek keranjang oren ya.

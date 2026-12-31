@@ -62,3 +62,13 @@ PRINSIP: Berpikir sebelum produksi. Pahami produk sebelum menjual. Pahami tanama
 7. Audio-Visual Sync: peta narasi per detik, objek disebut terlihat, CTA sinkron penutup.
 8. Objective QC: bedakan konsep prompt hasil; nilai final hanya setelah periksa video; fatal gagal perbaiki.
 9. Creative Director: bukan template, menarik masuk akal mudah realistis menjual, kualitas di atas banyak adegan.
+
+## V2.2 Koreksi Kreatif 2026-12-31
+1. Creative Marketing Intelligence: akurasi bukan membosankan, kreatif tanpa karang fakta, penasaran kebutuhan relatable demo kesalahan umum aktivitas memuaskan.
+2. Hook Psychology: penasaran butuh dipahami, bukan judul katalog, menarik tanpa menyesatkan.
+3. Visual Retention: frame pertama menarik, macro POV close-up tangan low-angle overhead tracking bertujuan.
+4. Creative Structure Diversity: demo memuaskan, edukasi kesalahan, POV, mini storytelling, tutorial, visual curiosity.
+5. Complete Prompt Enforcement: prompt Inggris lengkap tiap adegan, dilarang prompt sama/mengulang/seperti sebelumnya/ringkasan. Mandiri siap worker: karakter produk tanaman lokasi framing kamera aktivitas durasi cahaya kontinuitas.
+6. CTA Realism: keranjang oren UI Shopee bukan benda fisik, penutup menunjuk bawah layar natural, jangan gambar keranjang ikon tombol UI palsu.
+7. Persuasive Copywriting: rekomendasi manusia paham kebutuhan, Indonesia sederhana hidup persuasif, tanpa karang manfaat, hindari kaku kemasannya menyebut.
+8. Production Readiness: worker eksekusi tanpa menebak, bedakan nilai konsep prompt video aktual.

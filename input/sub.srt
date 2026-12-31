@@ -1,11 +1,23 @@
 1
-00:00:00,200 --> 00:00:04,214
-Daunnya rimbun, tapi buahnya sedikit? Jangan dibiarkan, ya!
+00:00:00,400 --> 00:00:01,700
+Daunnya kuning,
 
 2
-00:00:05,200 --> 00:00:09,214
-Rawat pakai Fruit Booster ini. Dosis dan caranya, ikut label ya!
+00:00:01,700 --> 00:00:03,050
+tanamannya kerdil banget ini.
 
 3
-00:00:10,200 --> 00:00:14,393
-Buahnya lebat, bunganya ramai! Langsung CO di keranjang oren sekarang!
+00:00:05,300 --> 00:00:07,400
+Coba pakai Highscore asam amino ini.
+
+4
+00:00:07,400 --> 00:00:09,190
+Dosisnya ikut label, ya.
+
+5
+00:00:10,300 --> 00:00:12,700
+Alhamdulillah, daunnya hijau lebar, buahnya lebat.
+
+6
+00:00:12,700 --> 00:00:14,760
+CO keranjang oren, ya!

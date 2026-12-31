@@ -1,0 +1,11 @@
+1
+00:00:00,300 --> 00:00:01,300
+Lihat tuangnya.
+
+2
+00:00:04,300 --> 00:00:07,300
+Media Tanam Super Trubus siap buat pot kamu.
+
+3
+00:00:08,300 --> 00:00:09,800
+Cek keranjang oren ya.

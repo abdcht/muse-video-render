@@ -1,0 +1,11 @@
+1
+00:00:00,300 --> 00:00:02,200
+Akhirnya mulai nanam di rumah.
+
+2
+00:00:04,300 --> 00:00:06,200
+Medianya pakai Super Trubus.
+
+3
+00:00:08,300 --> 00:00:10,600
+Yang mau ikut cek keranjang oren.

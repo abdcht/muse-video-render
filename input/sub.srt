@@ -1,11 +1,11 @@
 1
-00:00:00,000 --> 00:00:03,600
-Sebelum tanam, siapkan pot dan medianya dulu.
+00:00:00,300 --> 00:00:01,300
+Lihat tuangnya.
 
 2
-00:00:03,600 --> 00:00:08,200
-Super Trubus cocok buat sayur, buah, hias, dan persemaian.
+00:00:04,300 --> 00:00:07,300
+Media Tanam Super Trubus siap buat pot kamu.
 
 3
-00:00:08,200 --> 00:00:10,494
-Cek keranjang oren ya!
+00:00:08,300 --> 00:00:09,800
+Cek keranjang oren ya.

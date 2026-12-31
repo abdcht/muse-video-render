@@ -1,0 +1,7 @@
+# MASTER V2.1 w06 visual-satisfying Media Tanam Super Trubus
+Produk Rp11.797 10RB+ terjual rating 4,9 link https://shopee.co.id/product/409571518/27436249611 Hook TUANGNYA NAGIH final maks 12 detik 9:16 360p ilustrasi AI.
+Story macro tuang media slow satisfying pot penuh perempuan CTA. Gunakan ref.jpg assets/karakter-suami.png perempuan cantik berhijab penutup menunjuk bawah layar tanpa keranjang fisik UI.
+Kemasan putih garis merah logo oval hijau SUPER TRUBUS MEDIA TANAM HDG konsisten pot teras cahaya karakter. Jangan karang manfaat hasil instan.
+Prompt tiap adegan Inggris lengkap mandiri framing kamera aktivitas durasi kontinuitas. VO Indonesia remaja antusias keras sinkron: Lihat tuangnya. Media Tanam Super Trubus siap buat pot kamu. Cek keranjang oren ya.
+Beacon periksa frame awal tengah akhir transisi tiap klip sebelum renderer perbaiki bermasalah QC nyata target 90 laporkan durasi kendala Telegram.
+Bertahap root input bersama arsipkan lama output clips vo sub caption komentar link hapus queue/w06/job.md setelah verifikasi.

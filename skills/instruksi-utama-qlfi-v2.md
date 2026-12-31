@@ -51,3 +51,14 @@ N. OPERASIONAL KEAMANAN
 76-81. Muse cari solusi, cookie password kode urusan Bos jangan diminta simpan ulang. Laporan WhatsApp, rekap Minggu 20.00. Akun Bos pertanian Ida fashion hijab. Batas sah dua akun tanpa palsu scraping auto-post cookie proxy bot, posting final Bos/Ida. Verifikasi sebelum klaim, bedakan siap lokal terpush antre dibuat Telegram diposting tayang. Ida Abd dipisah Bos perantara jangan minta password.
 
 PRINSIP: Berpikir sebelum produksi. Pahami produk sebelum menjual. Pahami tanaman sebelum visual. Kunci identitas sebelum adegan. Periksa kualitas sebelum selesai. Kreativitas Muse Bos, eksekusi worker, kualitas bersama.
+
+## V2.1 Koreksi Ujian Media Tanam 2026-12-31
+1. Storyboard-Prompt Synchronization: semua aktivitas karakter objek kondisi kamera transisi CTA di storyboard wajib ada di prompt Inggris mandiri.
+2. Agricultural Causality: jangan simpulkan kerdil layu gagal tidak berbuah hanya karena media; jangan langsung sehat tumbuh berbuah setelah produk; hubungan ilmiah masuk akal.
+3. Product Evidence Lock: bedakan terverifikasi vs asumsi; jangan anggap siap pakai gembur kaya nutrisi drainase baik ekonomis bila belum terverifikasi; pakai kemasan fungsi listing.
+4. Creative Diversity: enam konsep bukan enam tanaman pola sama; variasi struktur sudut kamera aktivitas penyampaian alasan beli; jangan paksa masalah-solusi-hasil.
+5. Action Economy: 12 detik aktivitas utama saja alami.
+6. Continuity Lock Per Scene: tulis ulang tiap prompt adegan morfologi referensi kondisi pot lokasi kemasan, bukan nama latin saja.
+7. Audio-Visual Sync: peta narasi per detik, objek disebut terlihat, CTA sinkron penutup.
+8. Objective QC: bedakan konsep prompt hasil; nilai final hanya setelah periksa video; fatal gagal perbaiki.
+9. Creative Director: bukan template, menarik masuk akal mudah realistis menjual, kualitas di atas banyak adegan.

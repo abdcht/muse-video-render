@@ -1,0 +1,11 @@
+1
+00:00:00,300 --> 00:00:02,340
+Pot kosong tapi mau mulai nanam?
+
+2
+00:00:03,400 --> 00:00:05,640
+Siapkan Media Tanam Super Trubus dulu.
+
+3
+00:00:08,400 --> 00:00:09,830
+Cek keranjang oren ya.

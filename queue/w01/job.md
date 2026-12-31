@@ -1,0 +1,10 @@
+# UJI PRODUKSI V2.2 Media Tanam Super Trubus Beacon w01 saja
+Produk terverifikasi listing: Media Tanam Super Trubus Organik Siap Pakai, Rp11.797, 10RB+ terjual, rating 4,9, berat kering 3kg. Komposisi listing sekam bakar, sekam mentah, serbuk kayu, cocopeat, pupuk organik, kompos. Link https://shopee.co.id/product/409571518/27436249611
+Hook teks besar JANGAN ASAL ISI POT! Final maksimal 12 detik vertikal 9:16 360p. Ilustrasi AI.
+Gunakan ref.jpg dan assets/karakter-suami.png serta karakter perempuan penutup secara langsung. Kemasan pot lokasi cahaya konsisten.
+Clip1 0-3 POV overhead pot hitam kosong teras ubin, karung masuk frame. Prompt: Vertical 9:16 3 seconds POV overhead smartphone empty black plastic pot Indonesian terrace tiles male farmer feet edges same white sack red border green oval SUPER TRUBUS logo red MEDIA TANAM HDG sliding right morning light no plant no basket no UI. VO Pot baru jangan asal isi tanah.
+Clip2 3-8 close tracking tangan menuang media ke pot sama. Prompt: Vertical 9:16 5 seconds close tracking male farmer hands pour planting media same white SUPER TRUBUS sack red border green oval logo into same black pot same terrace slow satisfying pour packaging unchanged morning light no growth no basket no UI. VO Pakai Super Trubus, buat sayur buah dan hias.
+Clip3 8-12 low angle perempuan cantik berhijab glowing berisi proporsional pinggang ramping samping pot terisi karung sama menunjuk bawah layar natural. Prompt: Vertical 9:16 4 seconds low angle beautiful hijab woman glowing beside same filled black pot same white SUPER TRUBUS sack same terrace pointing bottom screen morning light no physical basket no Shopee icon no button no UI. VO Yang mau nanam, cek keranjang oren ya.
+Voiceover Indonesia remaja antusias keras -14 LUFS musik jauh di bawah, singkat natural.
+Beacon wajib periksa tiap klip frame awal tengah akhir transisi sebelum renderer, perbaiki klip bermasalah, laporkan QC durasi aktual referensi kendala status Telegram.
+Output root input/ clips vo.mp3 sub.srt caption.txt komentar.txt link-produk.txt arsipkan lama hapus queue/w01/job.md setelah verifikasi.

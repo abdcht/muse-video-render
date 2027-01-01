@@ -1,11 +1,11 @@
 1
-00:00:00,100 --> 00:00:01,854
-Jangan asal aplikasi.
+00:00:00,300 --> 00:00:02,100
+Sawah rapi enak dilihat.
 
 2
-00:00:02,100 --> 00:00:06,951
-Highscore dikocor dua mili per liter sesuai label, langsung ke pangkal tanaman.
+00:00:04,300 --> 00:00:06,400
+Gulma terkendali pakai Vulgar.
 
 3
-00:00:09,200 --> 00:00:10,813
-Cek produknya di bawah!
+00:00:08,300 --> 00:00:09,800
+Cek keranjang oren ya.

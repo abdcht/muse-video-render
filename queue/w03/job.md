@@ -1,3 +1,0 @@
-# Khiban Instant Bandan Kaos Rayon Cooltech Air Flow w03 kantor
-Rp33.000 10RB+ terjual rating 4,9 link https://shopee.co.id/product/270402006/52216324547 Hook RAPI BUAT KERJA maks12detik 9:16.
-Karakter Aisyah CHAR-AISYAH-001 dari karakter-aisyah.jpg wajah sama. Produk ref.jpg khiban cream panjang depan belakang 80cm. Suasana jalan pagi ke kantor outfit putih cream, beda video lain jangan duplikat. VO perempuan natural: Buat kerja tetap rapi dan nyaman. Khiban rayon airflow, cek keranjang oren. Penutup menunjuk bawah layar. Caption maks150 tanpa shopeeaffiliate tanpa info AI. QC frame. Output root input arsipkan lama hapus queue/w03/job.md.

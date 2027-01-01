@@ -6,7 +6,7 @@ Referensi kemasan wajib: ref.jpg di folder ini. Kemasan harus persis: botol plas
 
 Fakta terverifikasi: official store, rating 4,9, 10RB+ terjual. Metode galeri listing: kocor 2 mL/L. Demo wajib mengocor larutan memakai gembor/alat kocor ke tanah pangkal tanaman timun. Bukan semprot daun, bukan tuang langsung dari botol, bukan janji hasil instan.
 
-Hook overlay: SEMPROTAN HALUS, DAUN BASAH
+Hook overlay: KOCOR KE PANGKALNYA!
 Voiceover verbatim laki-laki muda Indonesia antusias natural, keras jelas, -14 LUFS:
 “Jangan asal aplikasi. Highscore dikocor dua mili per liter sesuai label, langsung ke pangkal tanaman. Cek produknya di bawah!”
 

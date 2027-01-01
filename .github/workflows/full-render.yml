@@ -43,24 +43,24 @@ jobs:
             VF="${VF},subtitles=input/sub.srt:force_style='Fontsize=16,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,Outline=2,Alignment=2,MarginV=50'"
           fi
 
-          # 4. Gabung Audio + Render Final + Strip Metadata C2PA
+          # 4. Gabung Audio + Render Final + Bersihkan Metadata Teknis
           if [ -f "input/vo.mp3" ] && [ -f "input/bgm.mp3" ]; then
             ffmpeg -y -i temp/merged_video.mp4 -i input/vo.mp3 -stream_loop -1 -i input/bgm.mp3 \
               -filter_complex "[1:a]atempo=1.02,highpass=f=80,lowpass=f=15000[vo];[2:a]volume=0.15[bgm];[vo][bgm]amix=inputs=2:duration=first:dropout_transition=2[aout]" \
-              -map 0:v -map "[aout]" -map_metadata -1 -map_chapters -1 \
+              -map 0:v -map "[aout]" -map_metadata -1 -map_chapters -1 -metadata comment="Ilustrasi AI untuk Shopee Affiliate; aktifkan label AI Shopee bila tersedia" \
               -vf "$VF" -c:v libx264 -preset medium -crf 21 -pix_fmt yuv420p \
               -c:a aac -b:a 192k -shortest -movflags +faststart \
               output/final_clean.mp4
           elif [ -f "input/vo.mp3" ]; then
             ffmpeg -y -i temp/merged_video.mp4 -i input/vo.mp3 \
-              -map 0:v -map 1:a -map_metadata -1 -map_chapters -1 \
+              -map 0:v -map 1:a -map_metadata -1 -map_chapters -1 -metadata comment="Ilustrasi AI untuk Shopee Affiliate; aktifkan label AI Shopee bila tersedia" \
               -vf "$VF" -af "atempo=1.02,highpass=f=80,lowpass=f=15000" \
               -c:v libx264 -preset medium -crf 21 -pix_fmt yuv420p \
               -c:a aac -b:a 192k -shortest -movflags +faststart \
               output/final_clean.mp4
           else
             ffmpeg -y -i temp/merged_video.mp4 \
-              -map_metadata -1 -map_chapters -1 \
+              -map_metadata -1 -map_chapters -1 -metadata comment="Ilustrasi AI untuk Shopee Affiliate; aktifkan label AI Shopee bila tersedia" \
               -vf "$VF" -c:v libx264 -preset medium -crf 21 -pix_fmt yuv420p \
               -an -movflags +faststart \
               output/final_clean.mp4
@@ -87,7 +87,6 @@ jobs:
           if os.path.exists("input/caption.txt"):
               with open("input/caption.txt", "r", encoding="utf-8") as f:
                   raw = f.read().strip()
-              raw = re.sub(r'Video ilustrasi dibantu AI[^.\n]*\.?', '', raw, flags=re.IGNORECASE).strip()
               parts = re.split(r'\n\s*Komentar\s+semat\s*:\s*\n?', raw, flags=re.IGNORECASE)
               main_caption = re.sub(r'^\[AFFILIAT\s*\d*\]\s*', '', parts[0].strip(), flags=re.IGNORECASE).strip()
               pinned_comment = parts[1].strip() if len(parts) > 1 else ""

@@ -1,3 +1,0 @@
-# Khiban Instant Bandan Kaos Rayon Cooltech Air Flow w02 rumah
-Rp33.000 10RB+ terjual rating 4,9 link https://shopee.co.id/product/270402006/52216324547 Hook SAT SET BERANGKAT maks12detik 9:16.
-Karakter Aisyah CHAR-AISYAH-001 dari karakter-aisyah.jpg wajah sama. Produk ref.jpg khiban cream panjang depan belakang 80cm. Suasana di rumah depan cermin pakai cepat ambil tas, beda video lain jangan duplikat. VO perempuan natural: Buru-buru berangkat? Khiban instan ini sat set rapi. Cek keranjang oren. Penutup menunjuk bawah layar. Caption maks150 tanpa shopeeaffiliate tanpa info AI. QC frame. Output root input arsipkan lama hapus queue/w02/job.md.

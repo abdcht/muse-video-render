@@ -1,11 +1,7 @@
 1
-00:00:00,200 --> 00:00:02,658
-Gulma di sawah jangan dibiarkan.
+00:00:00,300 --> 00:00:03,100
+Jalan sore tetap rapi pakai khiban instan.
 
 2
-00:00:04,200 --> 00:00:06,194
-Semprot Vulgar sesuai label.
-
-3
-00:00:08,400 --> 00:00:09,785
+00:00:08,600 --> 00:00:10,000
 Cek keranjang oren ya.

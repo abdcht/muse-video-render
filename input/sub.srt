@@ -1,11 +1,7 @@
 1
-00:00:00,300 --> 00:00:01,400
-Buru-buru berangkat?
+00:00:00,300 --> 00:00:02,500
+Buat kerja tetap rapi dan nyaman.
 
 2
-00:00:01,900 --> 00:00:04,200
-Khiban instan ini sat set rapi.
-
-3
-00:00:08,600 --> 00:00:09,900
-Cek keranjang oren.
+00:00:08,000 --> 00:00:10,900
+Khiban rayon airflow, cek keranjang oren.

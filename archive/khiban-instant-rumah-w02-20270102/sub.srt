@@ -1,0 +1,11 @@
+1
+00:00:00,300 --> 00:00:01,400
+Buru-buru berangkat?
+
+2
+00:00:01,900 --> 00:00:04,200
+Khiban instan ini sat set rapi.
+
+3
+00:00:08,600 --> 00:00:09,900
+Cek keranjang oren.

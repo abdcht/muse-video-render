@@ -1,11 +1,11 @@
 1
-00:00:00,100 --> 00:00:02,410
-Dosis lebih belum tentu lebih baik.
+00:00:00,200 --> 00:00:02,000
+Tanaman terlihat kurang segar?
 
 2
-00:00:02,600 --> 00:00:05,966
-Ikuti label, Highscore dikocor dua mili per liter.
+00:00:02,300 --> 00:00:06,600
+Cek dulu, baca label, lalu kocor Highscore dua mili per liter.
 
 3
-00:00:09,200 --> 00:00:10,966
+00:00:09,200 --> 00:00:10,900
 Produknya ada di bawah, ya!

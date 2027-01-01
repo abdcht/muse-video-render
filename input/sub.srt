@@ -1,11 +1,11 @@
 1
-00:00:00,200 --> 00:00:02,362
-Teki di sawah bikin pusing?
+00:00:00,200 --> 00:00:02,658
+Gulma di sawah jangan dibiarkan.
 
 2
-00:00:04,200 --> 00:00:08,137
-Pakai Vulgar 865 SL sesuai petunjuk.
+00:00:04,200 --> 00:00:06,194
+Semprot Vulgar sesuai label.
 
 3
-00:00:08,400 --> 00:00:09,899
-Cek keranjang oren.
+00:00:08,400 --> 00:00:09,785
+Cek keranjang oren ya.

@@ -1,7 +1,7 @@
 1
-00:00:00,300 --> 00:00:03,100
-Jalan sore tetap rapi pakai khiban instan.
+00:00:00,300 --> 00:00:03,400
+Hijab instan adem, tinggal pakai langsung rapi.
 
 2
-00:00:08,600 --> 00:00:10,000
+00:00:08,600 --> 00:00:10,100
 Cek keranjang oren ya.

@@ -1,11 +1,11 @@
 1
-00:00:00,200 --> 00:00:02,000
-Tanaman terlihat kurang segar?
+00:00:00,100 --> 00:00:01,854
+Jangan asal aplikasi.
 
 2
-00:00:02,300 --> 00:00:06,600
-Cek dulu, baca label, lalu kocor Highscore dua mili per liter.
+00:00:02,100 --> 00:00:06,951
+Highscore dikocor dua mili per liter sesuai label, langsung ke pangkal tanaman.
 
 3
-00:00:09,200 --> 00:00:10,900
-Produknya ada di bawah, ya!
+00:00:09,200 --> 00:00:10,813
+Cek produknya di bawah!

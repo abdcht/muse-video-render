@@ -1,0 +1,3 @@
+# Booster Kelengkeng 250gr w02 buah-rontok
+Rp17.200 6RB+ terjual rating4,8 link https://shopee.co.id/product/842276317/25667680672 Hook BUAH RONTOK TERUS? maks12detik 9:16.
+Ref.jpg sachet putih panel oranye BOOSTER KELENGKENG Bio Booster 250gr persis. Suasana sore buah kelengkeng jatuh tanah close up tangkai beda lain jangan duplikat. Petani laki-laki penutup perempuan cantik berhijab menunjuk bawah. Dosis tabur pangkal sesuai label. VO remaja antusias keras: Buah kelengkeng rontok terus? Bantu kuatkan tangkainya pakai booster ini. Cek keranjang oren. Caption maks150 tanpa shopeeaffiliate tanpa info AI. QC frame. Output root input arsipkan lama hapus queue/w02/job.md.

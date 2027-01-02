@@ -1,3 +1,0 @@
-# Booster Kelengkeng 250gr w04 panen-lebat
-Rp17.200 6RB+ terjual rating4,8 link https://shopee.co.id/product/842276317/25667680672 Hook PANEN KELENGKENG LEBAT maks12detik 9:16.
-Ref.jpg sachet putih panel oranye BOOSTER KELENGKENG Bio Booster 250gr persis. Suasana panen pagi dompolan besar petani senyum perempuan penutup beda lain jangan duplikat. Petani laki-laki penutup perempuan cantik berhijab menunjuk bawah. Dosis tabur pangkal sesuai label. VO remaja antusias keras: Alhamdulillah dompolannya lebat. Booster kelengkengnya cek keranjang oren ya. Caption maks150 tanpa shopeeaffiliate tanpa info AI. QC frame. Output root input arsipkan lama hapus queue/w04/job.md.

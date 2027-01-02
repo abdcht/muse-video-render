@@ -1,3 +1,0 @@
-# Booster Kelengkeng 250gr w01 daun-rimbun
-Rp17.200 6RB+ terjual rating4,8 link https://shopee.co.id/product/842276317/25667680672 Hook DAUN RIMBUN BUAH SEDIKIT maks12detik 9:16.
-Ref.jpg sachet putih panel oranye BOOSTER KELENGKENG Bio Booster 250gr persis. Suasana kebun pagi pohon kelengkeng daun rimbun buah sedikit petani tabur pangkal beda lain jangan duplikat. Petani laki-laki penutup perempuan cantik berhijab menunjuk bawah. Dosis tabur pangkal sesuai label. VO remaja antusias keras: Daun rimbun tapi buah sedikit? Tabur Booster Kelengkeng di pangkalnya. Cek keranjang oren. Caption maks150 tanpa shopeeaffiliate tanpa info AI. QC frame. Output root input arsipkan lama hapus queue/w01/job.md.

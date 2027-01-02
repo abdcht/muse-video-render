@@ -1,7 +1,11 @@
 1
-00:00:00,300 --> 00:00:02,600
-Panjangnya syari, jatuhnya cantik.
+00:00:00,300 --> 00:00:02,100
+Daun rimbun tapi buah sedikit?
 
 2
-00:00:08,200 --> 00:00:10,700
-Khiban instan, cek keranjang oren ya.
+00:00:04,300 --> 00:00:06,200
+Tabur Booster Kelengkeng di pangkalnya.
+
+3
+00:00:08,600 --> 00:00:09,900
+Cek keranjang oren.
